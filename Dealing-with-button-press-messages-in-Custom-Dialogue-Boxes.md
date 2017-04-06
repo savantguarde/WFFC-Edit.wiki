@@ -20,7 +20,8 @@ If you examine selectDialogue.cpp and .h you will see an example of how this is 
 These three components allow the button click for the ok button to be mapped to the "OnBnClickedOk()" method.  this method can then do any processing required. Access other assets in the dialogue box (text boxes etc).  
 
 So for a new button: 
-1: Create a new method prototype in the header (note that you NEED the afx_msg prefix for the message map to be able to use it. 
-2: Define the method in the .cpp file.  at first just fill out a blank method so we can get things up and running before adding any complexity.
-3: add in the new map into the message map that ties the method to the button you wish. in the example here, the button is the IDOK button,  all the buttons you create will have an ID.  To determine the ID of any control in a dialogue box, Select it in the resource editor for the dialogue box and the properties tab will contain the ID value. Placing the ID for your custom button should correctly bing that button press to your custom method. 
+
+1. Create a new method prototype in the header (note that you NEED the afx_msg prefix for the message map to be able to use it. 
+2. Define the method in the .cpp file.  at first just fill out a blank method so we can get things up and running before adding any complexity.
+3. add in the new map into the message map that ties the method to the button you wish. in the example here, the button is the IDOK button,  all the buttons you create will have an ID.  To determine the ID of any control in a dialogue box, Select it in the resource editor for the dialogue box and the properties tab will contain the ID value. Placing the ID for your custom button should correctly bing that button press to your custom method. 
 
