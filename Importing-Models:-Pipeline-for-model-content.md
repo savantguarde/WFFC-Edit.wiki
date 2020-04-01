@@ -1,5 +1,7 @@
 The editor loads in .CMO files as the raw geometric data.  Described here is a step by step process to go from a Model created in Maya, to a .CMO file so that it can be used in the editor.
 
+Note that we are using the meshconverter tool found here under create new model here: https://github.com/microsoft/DirectXTK/wiki/Rendering-a-model
+
 Note that, if there is an error with your CMO file, there will be an exception and the program will crash at that point. 
 
 **MAYA to CMO Process:**
